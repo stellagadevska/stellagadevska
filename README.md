@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Stella Gadevska</h1>
 <h3 align="center">A passionate Frontend developer from Bulgaria.</h3>
 
-- 🔭 I’m currently working on my Master's Thesis (for Sofia University - Master's program in AI)
-
 - 🌱 I’m currently learning **AI**, **Machine Learning**, **Python**
 
 - 👨‍💻 All of my projects will be available at [https://stela-gadevska.vercel.app](https://stela-gadevska.vercel.app) (In progress)
