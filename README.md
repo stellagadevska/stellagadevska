@@ -3,9 +3,9 @@
 
 - 🌱 I’m currently learning **AI**, **Machine Learning**, **Python**
 
-- 👨‍💻 All of my projects will be available at [https://stela-gadevska.vercel.app](https://stela-gadevska.vercel.app) (In progress)
+- 👨‍💻 All of my projects will be available at [https://stella-gadevska.vercel.app](https://stela-gadevska.vercel.app) (In progress)
 
-- 📫 How to reach me **stelagadevska@gmail.com**
+- 📫 How to reach me **stellagadevska@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
